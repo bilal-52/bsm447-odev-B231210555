@@ -1,7 +1,7 @@
 # Felsefe Rafı — BSM447 Mobil Uygulama Geliştirme Dönem Ödevi
 
 ## Öğrenci ve Ödev Bilgileri
-- **Ad Soyad:** `Belal Almasri` (`BELAL ALMASRI`)
+- **Ad Soyad:** `Belal Almasri`
 - **Öğrenci No:** `B231210555`
 - **GitHub Deposu:** https://github.com/bilal-52/bsm447-odev-B231210555
 - **Konu ve Varyant:** `K05 · Kitap Rafı (Open Library)` — **Varyant c: Felsefe**
